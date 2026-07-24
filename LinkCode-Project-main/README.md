@@ -1,0 +1,248 @@
+﻿# LinkCode-Project
+# Pharmacy Management System
+
+## Project Description
+
+The **Pharmacy Management System** is a Python-based application developed to simplify the daily operations of a pharmacy. It provides modules for inventory management, sales and billing, employee management, expiry tracking, report generation, and user authentication. The project uses **Python**, **MySQL**, and **ReportLab** for database management and PDF report generation.
+
+This project is intended for educational purposes and demonstrates the use of Python programming, modular programming, MySQL database connectivity, and file handling.
+
+---
+
+# Features
+
+### User Authentication
+
+* User Registration
+* Secure Login
+* Admin and User roles
+
+### Inventory Management
+
+* Add Medicine
+* View Medicines
+* Search Medicine
+* Update Medicine
+* Delete Medicine
+* Stock Availability Check
+
+### Sales & Billing
+
+* Add Medicines to Cart
+* Remove Medicines from Cart
+* View Cart
+* Generate Customer Bill
+* Automatic GST Calculation
+* PDF Invoice Generation
+
+### Employee Management
+
+* Add Employee
+* View Employee Details
+* Search Employee
+* Update Employee Information
+* Delete Employee
+
+### Expiry Management
+
+* View Expired Medicines
+* View Medicines Expiring Within 30 Days
+* Remove Expired Stock
+
+### Reports
+
+* Inventory Report
+* Sales Report
+* Low Stock Report
+* Profit Report
+* Report History
+* PDF Report Generation
+
+---
+
+# Technologies Used
+
+* Python 3.x
+* MySQL
+* mysql-connector-python
+* ReportLab
+* VS Code 
+
+---
+
+# Software Requirements
+
+## Operating System
+
+* Windows 10/11
+* Linux
+* macOS
+
+## Software
+
+* Python 3.10 or above
+* MySQL Server
+* MySQL Workbench (Optional)
+* Visual Studio Code / PyCharm
+
+## Python Libraries
+
+Install the required libraries using:
+
+```bash
+pip install -r requirements.txt
+```
+
+The `requirements.txt` file contains:
+
+```
+mysql-connector-python
+reportlab
+```
+
+---
+
+# Installation Steps
+
+### Step 1
+
+Download or clone the project.
+
+### Step 2
+
+Install Python.
+
+### Step 3
+
+Install MySQL Server.
+
+### Step 4
+
+Create the database:
+
+```sql
+CREATE DATABASE pharmacy;
+```
+
+### Step 5
+
+Open the project and update the MySQL connection details in `database.py`.
+
+Example:
+
+```python
+host="localhost"
+user="root"
+password="your_password"
+database="pharmacy"
+```
+
+### Step 6
+
+Install the required Python packages.
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 7
+
+Run the project.
+
+```bash
+python main.py
+```
+
+---
+
+# Database Setup
+
+The application automatically creates the required tables if they do not exist.
+
+Tables created include:
+
+* login
+* medicines
+* employee
+* sales
+* report_history
+
+Sample data can also be inserted for testing.
+
+---
+
+# Default Login Credentials
+
+### Admin
+
+| Username | Password |
+| -------- | -------- |
+| admin    | admin123 |
+
+### User
+
+| Username | Password |
+| -------- | -------- |
+| user1    | user123  |
+
+You can also register new users using the Registration option.
+
+---
+
+# Project Modules
+
+* database.py
+* login.py
+* inventory.py
+* sales.py
+* employee.py
+* expiry.py
+* reports.py
+* main.py
+
+---
+
+# Project Workflow
+
+1. User registers or logs in.
+2. Authentication verifies the user role.
+3. Admin/User accesses the appropriate dashboard.
+4. Medicines are managed through the inventory module.
+5. Sales are processed using the billing module.
+6. Bills are generated and exported as PDF.
+7. Expired medicines are monitored and removed.
+8. Employees are managed.
+9. Reports are generated and stored.
+
+---
+
+# Future Enhancements
+
+* Web-based interface using Flask or Django
+* Barcode Scanner Integration
+* Email Invoice Feature
+* SMS Notifications
+* Online Payment Integration
+* Dashboard with Charts
+* Customer Management
+* Supplier Management
+* Purchase Management
+* Backup & Restore Database
+
+#
+
+#
+
+---
+
+# Conclusion
+
+The Pharmacy Management System successfully automates pharmacy operations such as inventory management, billing, employee management, expiry monitoring, and report generation. It demonstrates the practical application of Python programming with MySQL database connectivity and provides an efficient, user-friendly solution suitable for educational purposes.
+
+---
+
+**Developed Using:** Python, MySQL, ReportLab
+
+**Project Type:** Mini Project 
+
+
